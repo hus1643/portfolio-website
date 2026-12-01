@@ -23,5 +23,6 @@ Tutti gli orari sono in UTC (GMT+0). I numeri di versione seguono v{major}.{mino
 <summary>Version 1</summary>
 <ul>
 <li>v1.0.0 (2026-01-01 00:00): Initial release, created from the portfolio template.</li>
+<li data-commit="f9a076b">v1.0.1 (2026-12-01 11:41): first commit</li>
 </ul>
 </details>
