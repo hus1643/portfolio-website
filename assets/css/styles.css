@@ -166,20 +166,6 @@ body * {
   cursor: auto;
 }
 
-/*
-  The rocket cursor stands in for the native pointer everywhere it exists, so
-  the native one stays hidden regardless of the bubbles/performance toggles.
-  Marie Kondo mode is the only thing that retires it — restore the real cursor
-  there.
-*/
-html:not([data-marie-kondo="on"]) body {
-  cursor: none;
-}
-
-html:not([data-marie-kondo="on"]) body * {
-  cursor: none !important;
-}
-
 .page {
   min-height: 100vh;
 }
