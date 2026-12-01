@@ -1391,7 +1391,7 @@ function applyDemoMarkdown(markdown) {
   if (titleNode) {
     titleNode.textContent = title;
   }
-  document.title = `${title} | Your Name`;
+  document.title = `${title} | Hussein`;
 
   const body = removeDataBlocks(removeFirstHeading(markdown));
   stopAllMarkdownRotations();

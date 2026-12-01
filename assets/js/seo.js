@@ -40,87 +40,87 @@
   var PAGE_META = {
     home: {
       titleKey: "meta.title.home",
-      title: "Your Name — Your Job Title",
+      title: "Hussein — Your Job Title",
       descriptionKey: "meta.description.home",
-      description: "Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
+      description: "Hussein is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
       path: "/",
       type: "profile"
     },
     projects: {
       titleKey: "meta.title.projects",
-      title: "Projects — Your Name",
+      title: "Projects — Hussein",
       descriptionKey: "meta.description.projects",
-      description: "Personal projects by Your Name: machine learning, NLP, quantitative finance, language-learning apps, and production software.",
+      description: "Personal projects by Hussein: machine learning, NLP, quantitative finance, language-learning apps, and production software.",
       path: "/projects"
     },
     experience: {
       titleKey: "meta.title.experience",
-      title: "Experience — Your Name",
+      title: "Experience — Hussein",
       descriptionKey: "meta.description.experience",
-      description: "Roles, employers and experience of Your Name.",
+      description: "Roles, employers and experience of Hussein.",
       path: "/experience"
     },
     resources: {
       titleKey: "meta.title.resources",
-      title: "Resources — Your Name",
+      title: "Resources — Hussein",
       descriptionKey: "meta.description.resources",
-      description: "Notes, cheat sheets, fonts, and other resources published by Your Name.",
+      description: "Notes, cheat sheets, fonts, and other resources published by Hussein.",
       path: "/resources"
     },
     music: {
       titleKey: "meta.title.music",
-      title: "Music — Your Name",
+      title: "Music — Hussein",
       descriptionKey: "meta.description.music",
-      description: "Piano compositions, transcriptions, and arrangements by Your Name.",
+      description: "Piano compositions, transcriptions, and arrangements by Hussein.",
       path: "/music"
     },
     blog: {
       titleKey: "meta.title.blog",
-      title: "Blog — Your Name",
+      title: "Blog — Hussein",
       descriptionKey: "meta.description.blog",
-      description: "Writing by Your Name on machine learning, quantitative finance, language, and design.",
+      description: "Writing by Hussein on machine learning, quantitative finance, language, and design.",
       path: "/blog"
     },
     info: {
       titleKey: "meta.title.info",
-      title: "Info — Your Name",
+      title: "Info — Hussein",
       descriptionKey: "meta.description.info",
-      description: "Social profiles and contact details for Your Name.",
+      description: "Social profiles and contact details for Hussein.",
       path: "/info"
     },
     photography: {
       titleKey: "meta.title.photography",
-      title: "Photography — Your Name",
+      title: "Photography — Hussein",
       descriptionKey: "meta.description.photography",
-      description: "Landscape, cityscape, and architecture photography by Your Name.",
+      description: "Landscape, cityscape, and architecture photography by Hussein.",
       path: "/photography/"
     },
     releases: {
       titleKey: "meta.title.releases",
-      title: "Release notes — Your Name",
+      title: "Release notes — Hussein",
       descriptionKey: "meta.description.releases",
       description: "Changelog and release history for example.com.",
       path: "/releases"
     },
     apps: {
       titleKey: "meta.title.apps",
-      title: "Apps — Your Name",
+      title: "Apps — Hussein",
       descriptionKey: "meta.description.apps",
-      description: "Apps and tools built by Your Name.",
+      description: "Apps and tools built by Hussein.",
       path: "/apps"
     },
     settings: {
       titleKey: "meta.title.settings",
-      title: "Settings — Your Name",
+      title: "Settings — Hussein",
       descriptionKey: "meta.description.settings",
       description: "Site settings for example.com.",
       path: "/settings"
     },
     "textbook-project": {
       titleKey: "meta.title.textbook",
-      title: "Featured project — Your Name",
+      title: "Featured project — Hussein",
       descriptionKey: "meta.description.textbook",
-      description: "A featured project by Your Name.",
+      description: "A featured project by Hussein.",
       path: "/textbook-project"
     }
   };
@@ -199,18 +199,17 @@
     return {
       "@type": "Person",
       "@id": PERSON_ID,
-      "name": "Your Name",
-      "givenName": "Your",
-      "familyName": "Name",
+      "name": "Hussein",
+      "givenName": "Hussein",
       "alternateName": ["your-username"],
       "url": ORIGIN + "/",
       "image": {
         "@type": "ImageObject",
         "url": PROFILE_IMAGE,
         "contentUrl": PROFILE_IMAGE,
-        "caption": "Your Name"
+        "caption": "Hussein"
       },
-      "description": "Your Name is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
+      "description": "Hussein is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
       "jobTitle": "Your Job Title",
       "email": "mailto:hello@example.com",
       "worksFor": { "@type": "Organization", "name": "Your Company", "url": "https://example.com" },
@@ -234,7 +233,7 @@
           "@type": "ProfilePage",
           "@id": ORIGIN + "/#profile",
           "url": ORIGIN + "/",
-          "name": "Your Name",
+          "name": "Hussein",
           "isPartOf": { "@id": WEBSITE_ID },
           "about": { "@id": PERSON_ID },
           "mainEntity": person,
@@ -244,7 +243,7 @@
           "@type": "WebSite",
           "@id": WEBSITE_ID,
           "url": ORIGIN + "/",
-          "name": "Your Name",
+          "name": "Hussein",
           "alternateName": ["example.com"],
           "publisher": { "@id": PERSON_ID },
           "inLanguage": ["en-GB", "fr", "it", "ja", "zh"]
@@ -264,22 +263,21 @@
     if (title) document.title = title;
 
     ensureMeta('meta[name="description"]', { name: "description", content: description || "" });
-    ensureMeta('meta[name="author"]', { name: "author", content: "Your Name" });
+    ensureMeta('meta[name="author"]', { name: "author", content: "Hussein" });
     ensureMeta('meta[name="robots"]', {
       name: "robots",
       content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     });
 
     ensureMeta('meta[property="og:type"]', { property: "og:type", content: type });
-    ensureMeta('meta[property="og:site_name"]', { property: "og:site_name", content: "Your Name" });
+    ensureMeta('meta[property="og:site_name"]', { property: "og:site_name", content: "Hussein" });
     ensureMeta('meta[property="og:title"]', { property: "og:title", content: title || "" });
     ensureMeta('meta[property="og:description"]', { property: "og:description", content: description || "" });
     ensureMeta('meta[property="og:url"]', { property: "og:url", content: url });
     ensureMeta('meta[property="og:image"]', { property: "og:image", content: image });
-    ensureMeta('meta[property="og:image:alt"]', { property: "og:image:alt", content: "Your Name" });
+    ensureMeta('meta[property="og:image:alt"]', { property: "og:image:alt", content: "Hussein" });
     ensureMeta('meta[property="og:locale"]', { property: "og:locale", content: loc.replace("-", "_") });
-    ensureMeta('meta[property="profile:first_name"]', { property: "profile:first_name", content: "Your" });
-    ensureMeta('meta[property="profile:last_name"]', { property: "profile:last_name", content: "Name" });
+    ensureMeta('meta[property="profile:first_name"]', { property: "profile:first_name", content: "Hussein" });
 
     ensureMeta('meta[name="twitter:card"]', { name: "twitter:card", content: "summary_large_image" });
     ensureMeta('meta[name="twitter:site"]', { name: "twitter:site", content: "@yourusername" });
@@ -312,7 +310,7 @@
       ? "/blog/?post=" + encodeURIComponent(slug)
       : "/blog/?post=" + encodeURIComponent(slug);
     var url = absoluteUrl(path);
-    var title = (post.title || slug) + " | Your Name";
+    var title = (post.title || slug) + " | Hussein";
     var description = post.summary || post.description || t("meta.description.blog", PAGE_META.blog.description);
     var image = post.coverImage || post.image
       ? absoluteUrl(String(post.coverImage || post.image).replace(/^\.\.\//, "/").replace(/^assets\//, "/assets/"))
